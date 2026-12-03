@@ -35,8 +35,8 @@
 |-----------------------------|------------|
 | Lines in production         | **4.3M** |
 | Active codebases            | **13-15** |
-| Net lines this week         | **+3,847** |
-| Contributions in last year  | **9,532** |
+| Net lines this week         | **+10K** |
+| Contributions in last year  | **9,547** |
 
 **≈1×** the output of a 100-engineer team at a fraction of the cost.
 
@@ -46,5 +46,5 @@
 
 ![AI engineering velocity contribution heatmap](https://raw.githubusercontent.com/Jeep07/Jeep07/main/contributions.png)
 
-*Updated weekly via automation • 2026-12-02*
+*Updated weekly via automation • 2026-12-03*
 <!-- velocity:end -->
