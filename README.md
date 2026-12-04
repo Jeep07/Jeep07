@@ -36,7 +36,7 @@
 | Lines in production         | **4.3M** |
 | Active codebases            | **13-15** |
 | Net lines this week         | **+10K** |
-| Contributions in last year  | **9,551** |
+| Contributions in last year  | **9,554** |
 
 **≈1×** the output of a 100-engineer team at a fraction of the cost.
 
